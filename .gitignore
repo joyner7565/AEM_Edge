@@ -1,9 +1,23 @@
-.hlx/*
-coverage/*
-logs/*
-node_modules/*
+# Build outputs
+/bin/
+/out/
+/target/
+/build/
+/.classpath
+/.project
+/.settings/
+/.gradle/
+/.idea/
+*.iml
+*.class
+*.log
 
-helix-importer-ui
+# OS
 .DS_Store
-*.bak
-.idea
+Thumbs.db
+
+# JARs and local libs (kept in repo only if desired)
+/lib/*.jar
+
+# VSCode
+.vscode/
